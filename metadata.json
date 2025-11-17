@@ -1,0 +1,7 @@
+{
+  "name": " Smart Queue Tracker ",
+  "description": "A web application to track real-time queue lengths and waiting times for various places like banks, hospitals, and government offices. It serves both customers wanting to check queues and businesses managing them.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
